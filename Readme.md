@@ -7,12 +7,12 @@
 ██╗  ██╗██████╗  ██████╗ ██████╗ ███████╗
 ██║  ██║██╔══██╗██╔═══██╗╚════██╗╚════██║
 ███████║██████╔╝██║   ██║ █████╔╝    ██╔╝
-██╔══██║██╔══██╗██║▄▄ ██║██╔═══╝    ██╔╝ 
-██║  ██║██║  ██║╚██████╔╝███████╗   ██║  
-╚═╝  ╚═╝╚═╝  ╚═╝ ╚══▀▀═╝ ╚══════╝   ╚═╝  
+██╔══██║██╔══██╗██║▄▄ ██║██╔═══╝    ██╔╝
+██║  ██║██║  ██║╚██████╔╝███████╗   ██║
+╚═╝  ╚═╝╚═╝  ╚═╝ ╚══▀▀═╝ ╚══════╝   ╚═╝
 ```
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00FF41&background=000000&center=true&vCenter=true&width=600&lines=%24+whoami+--+Haroon+Rasheed;%24+status+--+Final+Year+CSE+Student;%24+stack+--+MERN+%7C+Python+%7C+AI+Tools;%24+mode+--+Open+to+Internships+%F0%9F%9F%A2)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00FF41&background=000000&center=true&vCenter=true&width=620&lines=%24+whoami+--+Haroon+Rasheed;%24+role+--+Full-Stack+Engineer+(MERN);%24+status+--+Final+Year+CSE+%40+MUET;%24+seeking+--+Software+Internship+%F0%9F%9F%A2)](https://git.io/typing-svg)
 
 ![Visitor Count](https://komarev.com/ghpvc/?username=hrq278&style=flat-square&color=00ff41&label=VISITORS&labelColor=000000)
 
@@ -21,17 +21,21 @@
 ---
 
 ```bash
-$ cat /etc/profile.d/haroon.sh
+$ cat /etc/profile.d/haroon.conf
 ```
 
 ```
 NAME        : Haroon Rasheed
 ALIAS       : hrq278
+ROLE        : Full-Stack Engineer
 UNIVERSITY  : Mehran UET, Jamshoro — CSE Final Year
-LOCATION    : Sindh, Pakistan [UTC+5]
-SPECIALITY  : MERN Stack Development
-INTERESTS   : AI Tooling · Deep Learning · Startup Ideas
-STATUS      : Seeking internship | Building in public
+CGPA        : 3.1 / 4.0
+LOCATION    : Hyderabad, Pakistan [UTC+5]
+EMAIL       : hrq278@gmail.com
+PHONE       : 0318-1300760
+SPECIALITY  : MERN Stack · Python · REST APIs
+AI_TOOLS    : Claude · GitHub Copilot · Cursor [daily use]
+STATUS      : Open to internships | Building in public
 ```
 
 ---
@@ -42,38 +46,67 @@ $ ls -la ~/skills/
 
 ```
 drwxr-xr-x  languages/
-  ├── python.py          # OOP, DSA, REST API integration
+  ├── python.py          # OOP, DSA, Logic Building, REST API integration
   ├── javascript.js      # ES6+, async/await, closures
-  ├── cplusplus.cpp      # Logic building, algorithms
-  ├── sql.sql            # Queries, joins, indexing
-  └── html_css.html      # Semantic HTML, responsive CSS
+  ├── cplusplus.cpp      # Data Structures & Algorithms
+  ├── sql.sql            # MySQL — queries, joins, indexing
+  └── html_css.html      # Semantic HTML5 + CSS3
 
 drwxr-xr-x  frontend/
-  ├── react.jsx          # Hooks, component architecture
-  ├── redux.js           # State management
-  ├── tailwind.css       # Utility-first styling
+  ├── react.jsx          # Hooks, component architecture, state mgmt
+  ├── redux.js           # Global state management
+  ├── tailwind.css       # Utility-first responsive design
   └── bootstrap.css      # Rapid UI prototyping
 
 drwxr-xr-x  backend/
-  ├── nodejs.js          # Runtime, event loop
-  ├── expressjs.js       # REST APIs, middleware
+  ├── nodejs.js          # Runtime, event loop, async
+  ├── expressjs.js       # REST APIs, middleware, JWT auth
   ├── mongodb.json       # NoSQL, Mongoose ODM
   └── mysql.sql          # Relational DB design
 
 drwxr-xr-x  tools/
-  ├── git                # Version control
-  ├── postman            # API testing
-  ├── vercel             # Deployment
-  ├── cloudinary         # Media management
-  ├── claude_ai          # AI-assisted development ★
-  ├── github_copilot     # Code completion ★
-  └── cursor             # AI code editor ★
+  ├── git                # Version control — branching, PRs
+  ├── github             # Open source, HacktoberFest contributor
+  ├── postman            # API testing & documentation
+  ├── vercel             # Frontend deployment
+  ├── cloudinary         # Media upload & management
+  ├── claude_ai          # AI-assisted dev ★ [daily]
+  ├── github_copilot     # Code completion   ★ [daily]
+  └── cursor             # AI code editor    ★ [daily]
 ```
 
 ---
 
 ```bash
-$ neofetch --github-stats hrq278
+$ ls ~/projects/ --sort=impact
+```
+
+```
+📁 lms/                              [HacktoberFest 2025]
+   ├── stack    : MERN (React · Node · Express · MongoDB)
+   ├── features : User roles · Course delivery · Content management
+   └── note     : ERP-aligned architecture — business app logic
+
+📁 movie-streaming-platform/         [2025]
+   ├── stack    : MERN · JWT (access + refresh tokens)
+   ├── features : Secure auth · Movie/TV discovery · Trailers · User history
+   └── note     : Scalable REST API design — production-ready patterns
+
+📁 vibbz/                            [2024]
+   ├── stack    : React · Node.js · Express · MongoDB · Cloudinary
+   ├── features : Full auth · Post creation · Real-time notifications
+   └── note     : Tailwind CSS · Component-based frontend architecture
+
+📁 simple-store/                     [2024]
+   ├── stack    : MERN
+   ├── features : Full CRUD · MongoDB integration · Product management
+   └── note     : Core business data patterns — close to ERP fundamentals
+```
+
+---
+
+```bash
+$ neofetch --github hrq278
 ```
 
 <div align="center">
@@ -92,33 +125,7 @@ $ neofetch --github-stats hrq278
 ---
 
 ```bash
-$ ls ~/projects/ --sort=stars
-```
-
-```
-📁 BreedScan-AI      [Python · MobileNetV2 · EfficientNetB3]
-   └── Cattle breed classifier — ~72% top-1 accuracy · Grad-CAM viz
-
-📁 DocSafe           [Flutter · Firebase]
-   └── Secure document vault mobile app
-
-📁 LockSnap-Lite     [Flutter · Firebase]
-   └── Privacy-first media locking app
-
-📁 VidGrab           [React]
-   └── yt-dlp command generator — frontend tool
-
-📁 BharKe            [MERN Stack]
-   └── Freight-tech startup — small truck owners, Sindh corridor
-
-📁 Price-Compare     [MERN Stack]
-   └── E-commerce multi-platform price comparison engine
-```
-
----
-
-```bash
-$ cat ~/badges/tech_stack.txt
+$ cat ~/badges/stack.txt
 ```
 
 <div align="center">
@@ -137,25 +144,28 @@ $ cat ~/badges/tech_stack.txt
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=00FF41)
 ![VS Code](https://img.shields.io/badge/VSCode-000000?style=flat-square&logo=visual-studio-code&logoColor=00FF41)
 ![Postman](https://img.shields.io/badge/Postman-000000?style=flat-square&logo=postman&logoColor=00FF41)
+![Claude AI](https://img.shields.io/badge/Claude_AI-000000?style=flat-square&logo=anthropic&logoColor=00FF41)
+![Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=github&logoColor=00FF41)
 
 </div>
 
 ---
 
 ```bash
-$ tail -f ~/logs/contribution_snake.log
+$ cat ~/achievements.log
 ```
 
-<div align="center">
-
-![Snake animation](https://github.com/hrq278/hrq278/blob/output/github-contribution-grid-snake-dark.svg)
-
-</div>
+```
+[2025] HacktoberFest — Open-source contributor
+       └── Built & shipped full Learning Management System
+[2025] Inter-Departmental Cricket Tournament
+       └── Represented department — teamwork & performance under pressure
+```
 
 ---
 
 ```bash
-$ trophy --username=hrq278 --no-frame
+$ trophy --username=hrq278 --theme=matrix
 ```
 
 <div align="center">
@@ -167,11 +177,23 @@ $ trophy --username=hrq278 --no-frame
 ---
 
 ```bash
-$ echo "Thanks for visiting. Happy hacking." && exit 0
+$ tail -f ~/logs/snake.svg
 ```
 
 <div align="center">
 
-`> system halted. connection closed.`
+![Snake animation](https://github.com/hrq278/hrq278/blob/output/github-contribution-grid-snake-dark.svg)
+
+</div>
+
+---
+
+```bash
+$ echo "hrq278@gmail.com | 0318-1300760 | Hyderabad, PK" && exit 0
+```
+
+<div align="center">
+
+`> session ended. thanks for visiting.`
 
 </div>
