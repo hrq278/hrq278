@@ -32,7 +32,6 @@ UNIVERSITY  : Mehran UET, Jamshoro — CSE Final Year
 CGPA        : 3.1 / 4.0
 LOCATION    : Hyderabad, Pakistan [UTC+5]
 EMAIL       : hrq278@gmail.com
-PHONE       : 0318-1300760
 SPECIALITY  : MERN Stack · Python · REST APIs
 AI_TOOLS    : Claude · GitHub Copilot · Cursor [daily use]
 STATUS      : Open to internships | Building in public
@@ -82,22 +81,22 @@ $ ls ~/projects/ --sort=impact
 ```
 
 ```
-📁 lms/                              [HacktoberFest 2025]
+📁 lms/                              [HacktoberFest ]
    ├── stack    : MERN (React · Node · Express · MongoDB)
    ├── features : User roles · Course delivery · Content management
    └── note     : ERP-aligned architecture — business app logic
 
-📁 movie-streaming-platform/         [2025]
+📁 movie-streaming-platform/        
    ├── stack    : MERN · JWT (access + refresh tokens)
    ├── features : Secure auth · Movie/TV discovery · Trailers · User history
    └── note     : Scalable REST API design — production-ready patterns
 
-📁 vibbz/                            [2024]
+📁 vibbz/                           
    ├── stack    : React · Node.js · Express · MongoDB · Cloudinary
    ├── features : Full auth · Post creation · Real-time notifications
    └── note     : Tailwind CSS · Component-based frontend architecture
 
-📁 simple-store/                     [2024]
+📁 simple-store/                    
    ├── stack    : MERN
    ├── features : Full CRUD · MongoDB integration · Product management
    └── note     : Core business data patterns — close to ERP fundamentals
@@ -177,12 +176,23 @@ $ trophy --username=hrq278 --theme=matrix
 ---
 
 ```bash
-$ tail -f ~/logs/snake.svg
+$ tail -f ~/logs.svg
 ```
-
 <div align="center">
 
-![Snake animation](https://github.com/hrq278/hrq278/blob/output/github-contribution-grid-snake-dark.svg)
+```
+██╗  ██╗██████╗  ██████╗ ██████╗ ███████╗
+██║  ██║██╔══██╗██╔═══██╗╚════██╗╚════██║
+███████║██████╔╝██║   ██║ █████╔╝    ██╔╝
+██╔══██║██╔══██╗██║▄▄ ██║██╔═══╝    ██╔╝
+██║  ██║██║  ██║╚██████╔╝███████╗   ██║
+╚═╝  ╚═╝╚═╝  ╚═╝ ╚══▀▀═╝ ╚══════╝   ╚═╝
+```
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00FF41&background=000000&center=true&vCenter=true&width=620&lines=%24+whoami+--+Haroon+Rasheed;%24+role+--+Full-Stack+Engineer+(MERN);%24+status+--+Final+Year+CSE+%40+MUET;%24+seeking+--+Software+Internship+%F0%9F%9F%A2)](https://git.io/typing-svg)
+
+
+</div>
 
 </div>
 
