@@ -40,38 +40,38 @@ STATUS      : Open to internships | Building in public
 ---
 
 ```bash
-$ ls -la ~/skills/
+$ ls -la ~/Skills/
 ```
 
 ```
-drwxr-xr-x  languages/
-  ├── python.py          # OOP, DSA, Logic Building, REST API integration
-  ├── javascript.js      # ES6+, async/await, closures
-  ├── cplusplus.cpp      # Data Structures & Algorithms
-  ├── sql.sql            # MySQL — queries, joins, indexing
-  └── html_css.html      # Semantic HTML5 + CSS3
+drwxr-xr-x  Languages/
+  ├── Python             # OOP, DSA, Logic Building, REST API integration
+  ├── Javascript         # ES6+, async/await, closures
+  ├── C++                # Data Structures & Algorithms
+  ├── SQL                # MySQL — queries, joins, indexing
+  └── HTML_CSS           # Semantic HTML5 + CSS3
 
-drwxr-xr-x  frontend/
-  ├── react.jsx          # Hooks, component architecture, state mgmt
-  ├── redux.js           # Global state management
-  ├── tailwind.css       # Utility-first responsive design
-  └── bootstrap.css      # Rapid UI prototyping
+drwxr-xr-x  Frontend/
+  ├── React              # Hooks, component architecture, state mgmt
+  ├── Redux              # Global state management
+  ├── Tailwind_CSS       # Utility-first responsive design
+  └── Bootstrap_CSS      # Rapid UI prototyping
 
-drwxr-xr-x  backend/
-  ├── nodejs.js          # Runtime, event loop, async
-  ├── expressjs.js       # REST APIs, middleware, JWT auth
-  ├── mongodb.json       # NoSQL, Mongoose ODM
-  └── mysql.sql          # Relational DB design
+drwxr-xr-x  Backend/
+  ├── Node_JS            # Runtime, event loop, async
+  ├── Express_JS         # REST APIs, middleware, JWT auth
+  ├── Mongo_DB           # NoSQL, Mongoose ODM
+  └── MySQL.             # Relational DB design
 
 drwxr-xr-x  tools/
-  ├── git                # Version control — branching, PRs
-  ├── github             # Open source, HacktoberFest contributor
-  ├── postman            # API testing & documentation
-  ├── vercel             # Frontend deployment
-  ├── cloudinary         # Media upload & management
-  ├── claude_ai          # AI-assisted dev ★ [daily]
-  ├── github_copilot     # Code completion   ★ [daily]
-  └── cursor             # AI code editor    ★ [daily]
+  ├── Git                # Version control — branching, PRs
+  ├── Github             # Open source, HacktoberFest contributor
+  ├── Postman            # API testing & documentation
+  ├── Vercel             # Frontend deployment
+  ├── Cloudinary         # Media upload & management
+  ├── Claude_ai          # AI-assisted dev ★ [daily]
+  ├── Github_copilot     # Code completion   ★ [daily]
+  └── Cursor             # AI code editor    ★ [daily]
 ```
 
 ---
@@ -81,22 +81,22 @@ $ ls ~/projects/ --sort=impact
 ```
 
 ```
-📁 lms/                              [HacktoberFest ]
+📁 LMS/                              [HacktoberFest ]
    ├── stack    : MERN (React · Node · Express · MongoDB)
    ├── features : User roles · Course delivery · Content management
    └── note     : ERP-aligned architecture — business app logic
 
-📁 movie-streaming-platform/        
+📁 Movie-Streaming-Platform/        
    ├── stack    : MERN · JWT (access + refresh tokens)
    ├── features : Secure auth · Movie/TV discovery · Trailers · User history
    └── note     : Scalable REST API design — production-ready patterns
 
-📁 vibbz/                           
+📁 Vibbz/                           
    ├── stack    : React · Node.js · Express · MongoDB · Cloudinary
    ├── features : Full auth · Post creation · Real-time notifications
    └── note     : Tailwind CSS · Component-based frontend architecture
 
-📁 simple-store/                    
+📁 Simple-Store/                    
    ├── stack    : MERN
    ├── features : Full CRUD · MongoDB integration · Product management
    └── note     : Core business data patterns — close to ERP fundamentals
