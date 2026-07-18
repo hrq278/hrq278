@@ -199,7 +199,7 @@ $ tail -f ~/logs.svg
 ---
 
 ```bash
-$ echo "hrq278@gmail.com | 0318-1300760 | Hyderabad, PK" && exit 0
+$ echo "hrq278@gmail.com | 0318-1300760 | Hyderabad, PK"
 ```
 
 <div align="center">
